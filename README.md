@@ -12,7 +12,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm Suzan from Iraq<br><br>- 🔭 I am a programmer with a  Computer Science degree<br>- 📚 I'm currently learning LLM & AI agent</p>
+<p data-importer="text" align="left">I'm Suzan from Iraq<br><br>- 👩‍🎓 I am a programmer with a  Computer Science degree<br>- 📚 Interested in AI, Machine Learning and Large Language Models (LLMs).<br>- 🔬Currently exploring new technologies and developing practical projects.</p>
 
 ###
 
@@ -45,5 +45,9 @@
 <div data-importer="socials" align="center">
   <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
 </div>
+
+###
+
+<p data-importer="text" align="left">Hello World!!</p>
 
 ###
